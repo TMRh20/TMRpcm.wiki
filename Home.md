@@ -31,10 +31,10 @@ Using iTunes:
 
 Using Audacity:
 	
-    Tracks > Stereo Track to Mono    
-    Project Rate (HZ) > set to 32000, 22050, 16000 or 11025    
-    File > Export > Save as type: Other uncompressed files > Options...    
-    Select WAV, Unsigned 8 bit PCM    
+    Tracks > Mix -> Mix Stereo down to Mono    
+    Audio Setup -> Audio Settings -> Project Rate (HZ) > set to 32000, 22050, 16000 or 11025    
+    File > Export > Export as WAV -> Save as type: Other uncompressed files
+    Format Options -> Select WAVEX(Microsoft), Unsigned 8 bit PCM    
     
 Then copy file to SD card using computer
 
