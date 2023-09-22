@@ -39,7 +39,7 @@ Using Audacity:
 Then copy file to SD card using computer
 
 ### **Connecting Everything**
-The SD card should be connected as usual per https://www.arduino.cc/en/reference/SD 
+The SD card should be formatted as FAT16 and connected as usual per https://www.arduino.cc/en/reference/SD 
 
 The speaker can be connected directly to the output pins. On ATMega328 devices (Uno,Nano,etc) pins 9,10. See your board info for the main 16-bit timer/PWM output pins of your board.
 
