@@ -222,9 +222,10 @@ There is one main Arduino AVR register that controls playback & recording speed.
             tmrpcm.speedDown(5); -- Speeds down the audio by adjusting the control value by 5
             tmrpcm.getSpeed(); -- Gets the current control value of the audio playing. This will vary with sample rate.
             tmrpcm.setSpeed(350); -- Sets the current control value of the audio playing
+            tmrpcm.setSpeed(350,1); -- Same as above, and makes it persistent so the same value will be used for the next track(s)
     
     This will also work with the extra timers on the Arduino Mega 2560:
-    Syntax: tmrpcm.speedUp(10, 1);  -- Speeds up the audio on the secondary timer
+    Syntax: tmrpcm.speedUp(10,0,1);  -- Speeds up the audio on the secondary timer
 
 
 ### **Audio streaming over NRF24L01+ radio link**
