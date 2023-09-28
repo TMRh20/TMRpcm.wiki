@@ -22,6 +22,8 @@ See pcmConfig.h to configure the following options:
     #define USE_TIMER2	     Use 8-bit TIMER2 instead of 16-bit timer(s)  
     #define rampMega	     Force manual selection of PWM enable/disable ramping method.  
     #define ENABLE_RF        Enable streaming of audio over radio link (NRF24L01+)      
+    #define ENABLE_RECORDING Enable recording, see below
+    #define SPEED_CONTROL    Enable on-the-fly speed control of audio & recording, see below
 
 ### **Speaker2/Complimentary Mode**
 This library outputs WAV data to two timer pins by default, although only one is fully enabled by default.
@@ -207,6 +209,23 @@ Audio recording is still being tested and may not perform as expected.
     Notes: SdFat library is recommended for recording.
     Class 4 SD card minimum recommended
     May need to increase buffSize
+
+### **Audio Speed Control**
+There is one main Arduino AVR register that controls playback & recording speed. These functions allow users to speed up & slow down audio playback and recording by adjusting this variable directly.
+
+    Usage: 
+    1. Edit pcmConfig.h and uncomment the #define SPEED_CONTROL
+    2. Start playing an audio track
+    3. Adjust the speed using the following commands:
+
+    Syntax: tmrpcm.speedUp(10); -- Speeds up the audio by adjusting the control value by 10
+            tmrpcm.speedDown(5); -- Speeds down the audio by adjusting the control value by 5
+            tmrpcm.getSpeed(); -- Gets the current control value of the audio playing. This will vary with sample rate.
+            tmrpcm.setSpeed(350); -- Sets the current control value of the audio playing
+    
+    This will also work with the extra timers on the Arduino Mega 2560:
+    Syntax: tmrpcm.speedUp(10, 1);  -- Speeds up the audio on the secondary timer
+
 
 ### **Audio streaming over NRF24L01+ radio link**
 This optional receiver library is included to enable PCM/WAV streaming/multicasting
