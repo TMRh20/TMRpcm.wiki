@@ -62,7 +62,7 @@ Disclaimer: Take advice at your own risk, I have never had a problem over years 
     audio.stopPlayback();      stops the music, but leaves the timer running
     audio.isPlaying();         returns 1 if music playing, 0 if not
     audio.pause();             pauses/unpauses playback
-    audio.quality(1);          Set 1 for 2x oversampling
+    audio.quality(1);          Set 1 for 2x oversampling, 0 for normal. Must be called before playback.
     audio.volume(0);           1(up) or 0(down) to control volume
     audio.setVolume(0);        0 to 7. Set volume level
     audio.loop(1);             0 or 1. Can be changed during playback for full control of looping. 
