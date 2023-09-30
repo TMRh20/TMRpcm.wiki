@@ -33,7 +33,7 @@ Using iTunes:
 Using Audacity:
 	
     Tracks > Mix -> Mix Stereo down to Mono    
-    Audio Setup -> Audio Settings -> Project Rate (HZ) > set to 32000, 22050, 16000 or 11025    
+    Audio Setup -> Audio Settings -> Project Rate (HZ) > set to 32000, 22050, 16000 or 11025 (16kHz recommended)
     File > Export > Export as WAV -> Save as type: Other uncompressed files
     Format Options -> Select WAVEX(Microsoft), Unsigned 8 bit PCM    
     
