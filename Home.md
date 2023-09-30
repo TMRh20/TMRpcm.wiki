@@ -18,7 +18,8 @@ See the [Advanced Features wiki page](https://github.com/TMRh20/TMRpcm/wiki/Adva
    * Single timer operation: TIMER1 (Uno,Mega) or TIMER3,4 or 5 (Mega)
    * Complimentary output or dual speakers  
    * 2x Oversampling  
-   * Supported devices: Arduino Uno, Nano, Mega, etc.  
+   * Supported devices: Arduino Uno, Nano, Mega, etc.
+   * *New 2023*: Users can now use the 'F' macro to store song names in program memory: `tmrpcm.play(F("music.wav"));`
    * More! See the [Advanced Features wiki page](https://github.com/TMRh20/TMRpcm/wiki/Advanced-Features)
    for additional features  
   
